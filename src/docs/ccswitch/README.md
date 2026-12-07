@@ -111,9 +111,7 @@ paru -S cc-switch-bin
 点击右侧传送门查看 [如何进行环境检查？](/docs/cli/1-env.html)
 :::
 
-::: warning 不提供 Gemini CLI 教程
-本站不再提供 Gemini CLI 的配置教程（该工具几乎无法正常使用）。CC-Switch 若仍显示 Gemini 入口，请忽略；使用 Gemini 模型请改用 Cline / Roo Code 等，见 [Gemini 相关问题](/docs/faq/Gemini.html)。
-:::
+Antigravity 在左侧栏单独一项，配置步骤见 [Antigravity配置](/docs/ccswitch/7-antigravity.html)。
 
 
 
@@ -227,6 +225,12 @@ codex
 ```
 
 ![](/assets/image/Cli/010.webp)
+
+## ::vscode-icons:file-type-gemini:: Antigravity配置
+
+左侧栏选择 **Antigravity**，全程使用 **直连**。编辑 PackyCode 时，请求地址填 `https://cf.api.fan`，协议选 **Gemini 原生 (genai)**，模型用 `gemini-4-carbon`、`gemini-4-hydrogen`、`gemini-4-neon`。完整步骤见 [Antigravity配置](/docs/ccswitch/7-antigravity.html)。
+
+![](/assets/image/CC-Switch/guide/v4/agy-edit.webp)
 
 ## ::material-icon-theme:claude:: Claude Desktop配置
 

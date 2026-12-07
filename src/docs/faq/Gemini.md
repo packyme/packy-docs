@@ -6,16 +6,10 @@ order: 3
 
 [[toc]]
 
-### 关于 Gemini CLI
+若需要使用 Gemini 模型，可以用：
 
-::: danger 不提供 Gemini CLI 教程
-Google 官方 **Gemini CLI**（`@google/gemini-cli`）目前稳定性较差，常见无法正常调用模型、无法粘贴图片等问题，**几乎无法正常使用**。
-
-因此本站**已移除** Gemini CLI 的安装与配置教程，也**不推荐**继续折腾该工具。
-:::
-
-若需要使用 Gemini 模型，请改用支持 **OpenAI 兼容接口** 的工具，例如：
-
+- [Antigravity 配置文件](/docs/cli/9-antigravity.html)
+- [Antigravity（CC Switch）](/docs/ccswitch/7-antigravity.html)
 - **Cline**（见下方教程）
 - **Roo Code**
 - [OpenCode](/docs/advanced/OpenCode.html)

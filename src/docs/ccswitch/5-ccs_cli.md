@@ -21,11 +21,9 @@ CC Switch CLI 适合服务器、SSH、macOS 终端和自动化场景使用。如
 
 统一管理多个 AI 编码 CLI 的供应商配置，并支持 MCP、Skills、提示词、本地代理和环境检查等功能。
 
-::: warning 不提供 Gemini CLI 教程
-本站不再提供 Gemini CLI 的配置说明。若 CC-Switch CLI 仍带有 `--app gemini`，请忽略；使用 Gemini 模型请参考 [Gemini 相关问题](/docs/faq/Gemini.html)。
-:::
-
 </div>
+
+Antigravity 请用桌面版 CC Switch 配置，见 [Antigravity配置](/docs/ccswitch/7-antigravity.html)。
 
 ![](/assets/image/CC-Switch/018.webp)
 
