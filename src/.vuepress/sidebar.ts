@@ -99,6 +99,11 @@ export default sidebar({
                     icon: "material-symbols:terminal",
                     link: "7-kimi-code.md",
                 },
+                {
+                    text: "Antigravity配置",
+                    icon: "vscode-icons:file-type-gemini",
+                    link: "9-antigravity.md",
+                },
 
             ],
         },
@@ -123,6 +128,11 @@ export default sidebar({
                     text: "Codex配置",
                     icon: "hugeicons:chat-gpt",
                     link: "3-codex.md",
+                },
+                {
+                    text: "Antigravity配置",
+                    icon: "vscode-icons:file-type-gemini",
+                    link: "7-antigravity.md",
                 },
                 {
                     text: "Claude Desktop配置",

@@ -4,12 +4,10 @@ icon: mdi:console
 order: 6
 ---
 
-PackyAPI 支持在命令行中使用 Claude Code、Codex、Grok Build、Kimi Code。
+PackyAPI 支持在命令行中使用 Claude Code、Codex、Grok Build、Kimi Code、Antigravity。
 
-::: warning 不提供 Gemini CLI 教程
-Google 官方 **Gemini CLI** 目前稳定性较差，几乎无法正常使用，本站**不再提供**其安装与配置教程。
-
-若需要使用 Gemini 模型，请改用 Cline、Roo Code、OpenCode 等支持 OpenAI 兼容接口的工具，详见 [Gemini 相关问题](/docs/faq/Gemini.html)。
+::: info Gemini 模型
+Antigravity 可以手改配置文件，见 [Antigravity配置](/docs/cli/9-antigravity.html)，也可以用 [CC Switch](/docs/ccswitch/7-antigravity.html)。其它接入方式见 [Gemini 相关问题](/docs/faq/Gemini.html)。
 :::
 
 ## 基础条件
@@ -17,7 +15,7 @@ Google 官方 **Gemini CLI** 目前稳定性较差，几乎无法正常使用，
 开始配置 CLI 前，请先完成以下步骤：
 
 1. 完成 [环境检查](/docs/cli/1-env.html)，确保 Node.js 和 npm 可以正常使用。
-2. 按各自页面的教程安装并配置 CLI：[Claude Code](/docs/cli/2-claude.html)、[Codex](/docs/cli/3-codex.html)、[Grok Build](/docs/cli/6-grok-build.html)、[Kimi Code](/docs/cli/7-kimi-code.html)。
+2. 按各自页面的教程安装并配置 CLI：[Claude Code](/docs/cli/2-claude.html)、[Codex](/docs/cli/3-codex.html)、[Grok Build](/docs/cli/6-grok-build.html)、[Kimi Code](/docs/cli/7-kimi-code.html)、[Antigravity](/docs/cli/9-antigravity.html)。Antigravity 不依赖 Node.js。
 
 ## API 端点说明
 
@@ -63,4 +61,6 @@ https://slb-v1.api.fan/v1
 [Grok Build配置教程](/docs/cli/6-grok-build.html)
 
 [Kimi Code配置教程](/docs/cli/7-kimi-code.html)
+
+[Antigravity配置教程](/docs/cli/9-antigravity.html)
 :::

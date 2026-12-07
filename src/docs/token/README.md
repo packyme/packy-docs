@@ -185,7 +185,8 @@ date: 2026-06-10
     - Gemini企业号池，更加稳定一些，不过价格稍贵，用 Gemini 系列一般接入这个分组的号池，体验很不错
 
 - **推荐接入方式：**
-    - Cline / Roo Code 等工具（**不推荐 Gemini CLI**）
+    - Cline / Roo Code 等工具
+    - [Antigravity](/docs/cli/9-antigravity.html)（桌面端与 `agy`，也可用 [CC Switch](/docs/ccswitch/7-antigravity.html)。令牌分组和模型 ID 以模型广场为准）
 
 - **是否支持接入第三方：**
     - √支持
@@ -203,7 +204,8 @@ date: 2026-06-10
     - 完全接的官方渠道的Gemini API，价格对标官方，适合企业用户。
 
 - **推荐接入方式：**
-    - Cline / Roo Code 等工具（**不推荐 Gemini CLI**）
+    - Cline / Roo Code 等工具
+    - [Antigravity](/docs/cli/9-antigravity.html)（桌面端与 `agy`，也可用 [CC Switch](/docs/ccswitch/7-antigravity.html)。令牌分组和模型 ID 以模型广场为准）
 
 - **是否支持接入第三方：**
     - √支持

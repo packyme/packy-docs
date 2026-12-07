@@ -64,3 +64,4 @@ Grok Build 走官方安装脚本，不通过 npm 全局安装，安装命令见 
 - [Codex配置](/docs/cli/3-codex.html)
 - [Grok Build配置](/docs/cli/6-grok-build.html)
 - [Kimi Code配置](/docs/cli/7-kimi-code.html)
+- [Antigravity配置](/docs/cli/9-antigravity.html)（不依赖 Node.js）
